@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Susana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo">
+                <a href="#">Clínica de Susana</a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar servicio o especialista">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="user-options">
+                <a href="#" class="mis-pedidos">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Mis Citas</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Mi cuenta</span>
+                </a>
+                <a href="#"><i class="fa-regular fa-heart"></i></a>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <nav class="main-nav">
+                <a href="#" class="nav-item">Servicios</a>
+                <a href="#" class="nav-item">Especialistas</a>
+                <a href="#" class="nav-item">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Clínica de Susana</h2>
+                    <h3>Cuidamos de vos y tu familia</h3>
+                </div>
+                <a href="#productos" class="hero-button">Ver Servicios</a>
+            </div>
+        </section>
+
+        <section id="productos" style="margin-top: 2rem;">
+            <h2>Nuestros Servicios</h2>
+            <div class="productos-container">
+                <!-- Los productos se cargan desde script.js -->
+            </div>
+        </section>
+    </main>
+
+
+
+    <footer>
+        <p>&copy; 2025 Clínica de Susana. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

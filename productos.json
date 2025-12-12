@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Consulta de Cardiología",
+    "imagen": "https://i.imgur.com/8a6z3wA.jpg",
+    "categoria": "Cardiología",
+    "destacado": true,
+    "especialista": "Dr. Juan Pérez"
+  },
+  {
+    "id": 2,
+    "nombre": "Consulta de Dermatología",
+    "imagen": "https://i.imgur.com/P1pA1iX.jpg",
+    "categoria": "Dermatología",
+    "destacado": true,
+    "especialista": "Dra. María García"
+  },
+  {
+    "id": 3,
+    "nombre": "Consulta de Pediatría",
+    "imagen": "https://i.imgur.com/e2a1j4p.jpg",
+    "categoria": "Pediatría",
+    "destacado": false,
+    "especialista": "Dr. Carlos Rodríguez"
+  },
+  {
+    "id": 4,
+    "nombre": "Consulta de Ginecología",
+    "imagen": "https://i.imgur.com/nJLP3j2.jpg",
+    "categoria": "Ginecología",
+    "destacado": true,
+    "especialista": "Dra. Ana Martínez"
+  },
+  {
+    "id": 5,
+    "nombre": "Consulta de Oftalmología",
+    "imagen": "https://i.imgur.com/X4bL2jX.jpg",
+    "categoria": "Oftalmología",
+    "destacado": false,
+    "especialista": "Dr. Luis Fernández"
+  },
+  {
+    "id": 6,
+    "nombre": "Consulta de Traumatología",
+    "imagen": "https://i.imgur.com/z2xYt9B.jpg",
+    "categoria": "Traumatología",
+    "destacado": false,
+    "especialista": "Dra. Sofía López"
+  },
+  {
+    "id": 7,
+    "nombre": "Consulta de Psicología",
+    "imagen": "https://i.imgur.com/kQvO2sK.jpg",
+    "categoria": "Psicología",
+    "destacado": false,
+    "especialista": "Lic. Laura Gómez"
+  },
+  {
+    "id": 8,
+    "nombre": "Consulta de Nutrición",
+    "imagen": "https://i.imgur.com/nL9vY4J.jpg",
+    "categoria": "Nutrición",
+    "destacado": false,
+    "especialista": "Lic. David Sánchez"
+  },
+  {
+    "id": 9,
+    "nombre": "Consulta de Odontología",
+    "imagen": "https://i.imgur.com/pYfM1aN.jpg",
+    "categoria": "Odontología",
+    "destacado": true,
+    "especialista": "Dr. Javier Torres"
+  },
+  {
+    "id": 10,
+    "nombre": "Consulta de Fisioterapia",
+    "imagen": "https://i.imgur.com/8C4ZzG7.jpg",
+    "categoria": "Fisioterapia",
+    "destacado": false,
+    "especialista": "Lic. Elena Ramírez"
+  }
+]
